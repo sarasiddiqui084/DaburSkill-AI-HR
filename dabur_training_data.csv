@@ -1,0 +1,251 @@
+Employee_ID,Department,Training_Program,Training_Hours,Completion_Status,Pre_Training_Score,Post_Training_Score,Feedback_Score,Training_Cost
+DBR001,Quality Control,Quality Management,2,In Progress,63,90,2,2865
+DBR002,Supply Chain,Product Knowledge,6,Completed,42,74,4,2025
+DBR003,Marketing,Quality Management,24,Completed,39,73,5,4976
+DBR004,Supply Chain,Product Knowledge,11,Completed,63,89,3,2146
+DBR005,Supply Chain,Leadership Development,23,Completed,38,71,3,513
+DBR006,Sales,Product Knowledge,6,In Progress,46,88,2,2778
+DBR007,Marketing,Product Knowledge,5,In Progress,36,63,1,3655
+DBR008,Marketing,Quality Management,3,Not Started,61,80,2,629
+DBR009,Marketing,Quality Management,21,Not Started,65,56,4,4314
+DBR010,Supply Chain,AI & Digital Skills,11,Completed,70,63,4,3716
+DBR011,Quality Control,AI & Digital Skills,20,In Progress,70,63,5,3438
+DBR012,Marketing,Leadership Development,2,Not Started,60,94,5,4428
+DBR013,R&D,AI & Digital Skills,6,In Progress,61,71,4,2540
+DBR014,Supply Chain,Product Knowledge,14,Completed,39,55,4,527
+DBR015,Sales,Quality Management,5,Completed,54,79,4,2613
+DBR016,Quality Control,AI & Digital Skills,17,Completed,45,94,2,1752
+DBR017,R&D,AI & Digital Skills,17,Not Started,44,79,4,4856
+DBR018,R&D,Leadership Development,24,Completed,74,93,3,2546
+DBR019,Sales,Data Analytics,3,Completed,72,89,1,4523
+DBR020,Quality Control,Leadership Development,18,Completed,40,57,4,4896
+DBR021,Supply Chain,Product Knowledge,21,Completed,42,91,1,3874
+DBR022,Manufacturing,Quality Management,13,Completed,57,84,2,3966
+DBR023,Quality Control,Leadership Development,19,Completed,60,92,1,3581
+DBR024,Sales,AI & Digital Skills,4,Completed,46,88,2,4278
+DBR025,R&D,Quality Management,2,Completed,60,66,3,1129
+DBR026,Supply Chain,Quality Management,2,In Progress,47,73,2,769
+DBR027,Quality Control,AI & Digital Skills,20,Completed,74,91,2,3139
+DBR028,Manufacturing,Leadership Development,12,In Progress,52,71,5,2493
+DBR029,Manufacturing,AI & Digital Skills,6,Completed,59,64,4,3391
+DBR030,Marketing,Data Analytics,13,Completed,67,66,4,3932
+DBR031,Marketing,Quality Management,4,In Progress,74,70,3,1780
+DBR032,Sales,Communication Skills,2,Completed,46,78,3,2860
+DBR033,Quality Control,Communication Skills,2,Completed,70,73,4,1075
+DBR034,Quality Control,Product Knowledge,9,Completed,38,62,5,1807
+DBR035,R&D,AI & Digital Skills,11,In Progress,39,85,4,3692
+DBR036,R&D,AI & Digital Skills,12,Completed,71,75,5,3678
+DBR037,R&D,Product Knowledge,13,Completed,42,71,3,3234
+DBR038,Marketing,Product Knowledge,14,Completed,62,77,1,2712
+DBR039,Quality Control,Product Knowledge,13,Completed,65,91,3,2852
+DBR040,Quality Control,Quality Management,15,Completed,43,70,3,4068
+DBR041,Manufacturing,Data Analytics,3,Completed,63,60,2,2155
+DBR042,Marketing,AI & Digital Skills,20,Completed,48,62,2,2079
+DBR043,Supply Chain,Quality Management,19,Completed,74,79,2,2703
+DBR044,Marketing,Product Knowledge,4,Completed,56,72,2,1890
+DBR045,Supply Chain,AI & Digital Skills,24,In Progress,45,79,5,2242
+DBR046,Manufacturing,Quality Management,18,Completed,57,66,4,2425
+DBR047,Sales,Data Analytics,9,Completed,35,69,1,1119
+DBR048,Quality Control,Quality Management,11,In Progress,71,80,3,1774
+DBR049,Manufacturing,Data Analytics,3,Completed,55,95,5,1456
+DBR050,Quality Control,Product Knowledge,20,Completed,60,80,1,2439
+DBR051,R&D,Data Analytics,10,In Progress,70,86,5,4453
+DBR052,Sales,AI & Digital Skills,8,Not Started,57,64,5,2881
+DBR053,Sales,Product Knowledge,5,Completed,35,70,3,1468
+DBR054,Manufacturing,AI & Digital Skills,22,In Progress,74,61,4,1816
+DBR055,Sales,Communication Skills,19,Completed,49,71,2,1543
+DBR056,Supply Chain,Leadership Development,14,Completed,55,77,4,781
+DBR057,Sales,Data Analytics,12,Completed,43,80,3,3344
+DBR058,Quality Control,Leadership Development,5,Not Started,43,75,3,1558
+DBR059,Quality Control,Leadership Development,22,Completed,44,76,3,4793
+DBR060,Quality Control,Data Analytics,5,Completed,60,61,1,3032
+DBR061,Quality Control,Product Knowledge,11,Completed,69,68,4,4328
+DBR062,Supply Chain,Communication Skills,6,Completed,59,69,4,1508
+DBR063,Marketing,AI & Digital Skills,10,Completed,60,61,5,1729
+DBR064,R&D,Quality Management,4,Completed,45,63,5,1535
+DBR065,Manufacturing,AI & Digital Skills,18,Completed,72,62,5,775
+DBR066,Quality Control,Quality Management,4,Completed,36,77,3,3240
+DBR067,Sales,AI & Digital Skills,17,Completed,41,83,4,2789
+DBR068,Quality Control,Data Analytics,5,Completed,52,72,3,1739
+DBR069,Sales,Communication Skills,19,Completed,61,85,1,625
+DBR070,R&D,Quality Management,18,Completed,68,84,5,4565
+DBR071,R&D,Product Knowledge,8,In Progress,61,93,3,4812
+DBR072,R&D,AI & Digital Skills,24,Completed,51,89,3,4368
+DBR073,Sales,AI & Digital Skills,6,Completed,58,72,1,1708
+DBR074,Quality Control,Quality Management,13,Completed,59,93,2,3749
+DBR075,R&D,Product Knowledge,18,Completed,41,71,4,1418
+DBR076,Supply Chain,Product Knowledge,24,Completed,40,68,2,4423
+DBR077,Sales,Data Analytics,14,Completed,58,85,5,4903
+DBR078,Sales,Data Analytics,24,Completed,67,78,3,2469
+DBR079,Quality Control,Data Analytics,4,Completed,63,89,1,3293
+DBR080,Sales,Data Analytics,10,Completed,56,88,1,1391
+DBR081,Sales,Data Analytics,18,Completed,60,57,4,4970
+DBR082,R&D,Data Analytics,18,Completed,62,91,2,2533
+DBR083,Quality Control,Communication Skills,21,Completed,55,94,4,1864
+DBR084,R&D,Product Knowledge,17,Completed,41,80,3,628
+DBR085,R&D,Data Analytics,23,Completed,51,77,4,1514
+DBR086,Quality Control,Product Knowledge,14,Completed,54,93,1,2299
+DBR087,Manufacturing,Product Knowledge,20,Completed,54,69,1,2018
+DBR088,R&D,Leadership Development,18,In Progress,56,58,5,4681
+DBR089,Supply Chain,Communication Skills,5,Completed,62,83,5,1698
+DBR090,Supply Chain,Data Analytics,13,Completed,74,76,3,4373
+DBR091,Sales,AI & Digital Skills,10,In Progress,41,79,2,2974
+DBR092,Supply Chain,Quality Management,20,In Progress,35,67,4,3985
+DBR093,Sales,AI & Digital Skills,13,Completed,66,72,3,4549
+DBR094,Manufacturing,Communication Skills,10,Completed,47,87,5,4219
+DBR095,Quality Control,Quality Management,8,In Progress,64,70,4,802
+DBR096,Quality Control,Communication Skills,15,Completed,57,56,5,4452
+DBR097,Quality Control,Product Knowledge,21,Completed,53,89,4,1486
+DBR098,Supply Chain,Quality Management,20,Completed,66,88,2,2363
+DBR099,Manufacturing,Product Knowledge,16,Completed,64,84,3,4940
+DBR100,Supply Chain,AI & Digital Skills,17,Completed,63,67,4,3572
+DBR101,Supply Chain,AI & Digital Skills,22,Completed,63,67,1,3624
+DBR102,Manufacturing,Quality Management,6,Completed,64,72,1,1827
+DBR103,Manufacturing,Quality Management,4,Completed,50,86,4,2908
+DBR104,Manufacturing,Data Analytics,13,Completed,74,86,4,4173
+DBR105,Manufacturing,Communication Skills,21,Completed,53,89,4,3791
+DBR106,Quality Control,Data Analytics,22,Completed,52,93,1,4533
+DBR107,Marketing,Communication Skills,5,Completed,35,83,1,1203
+DBR108,Marketing,Data Analytics,22,In Progress,48,83,4,1074
+DBR109,Manufacturing,Product Knowledge,24,Completed,36,70,5,3732
+DBR110,Marketing,Quality Management,17,Completed,62,64,5,3132
+DBR111,Marketing,AI & Digital Skills,8,Completed,64,84,2,4328
+DBR112,Manufacturing,Communication Skills,14,Completed,72,79,3,3730
+DBR113,Marketing,Communication Skills,22,Completed,38,93,5,988
+DBR114,Supply Chain,AI & Digital Skills,11,Completed,35,74,1,1847
+DBR115,Sales,Data Analytics,8,Completed,42,59,5,4181
+DBR116,Sales,Communication Skills,15,Completed,63,55,2,3673
+DBR117,Manufacturing,Product Knowledge,6,Completed,73,84,2,2167
+DBR118,Quality Control,Quality Management,4,Completed,37,57,3,2137
+DBR119,Manufacturing,AI & Digital Skills,24,Completed,66,68,5,4614
+DBR120,Quality Control,Quality Management,12,Completed,44,84,1,4053
+DBR121,Sales,Communication Skills,12,Completed,44,58,1,1500
+DBR122,Manufacturing,Communication Skills,19,In Progress,53,72,4,1350
+DBR123,R&D,AI & Digital Skills,16,Completed,68,91,1,1888
+DBR124,Supply Chain,Product Knowledge,13,Completed,67,79,3,4212
+DBR125,Marketing,Leadership Development,10,In Progress,57,55,3,1867
+DBR126,Quality Control,AI & Digital Skills,11,Completed,62,69,1,1321
+DBR127,R&D,Leadership Development,13,Completed,66,63,1,954
+DBR128,Marketing,Data Analytics,18,Completed,41,69,4,2124
+DBR129,Marketing,Leadership Development,7,Completed,63,78,1,3272
+DBR130,Manufacturing,Product Knowledge,8,Completed,42,58,4,4226
+DBR131,Marketing,Data Analytics,15,Completed,35,66,4,3647
+DBR132,Supply Chain,Leadership Development,14,Completed,37,91,1,4589
+DBR133,R&D,Data Analytics,9,Completed,58,91,2,2690
+DBR134,Marketing,Leadership Development,11,Completed,57,60,2,1416
+DBR135,Manufacturing,Product Knowledge,10,Completed,42,93,4,4486
+DBR136,Supply Chain,Leadership Development,19,Completed,71,78,1,3375
+DBR137,Sales,Leadership Development,3,Completed,37,65,2,1940
+DBR138,R&D,Leadership Development,6,Not Started,67,67,1,4900
+DBR139,Marketing,AI & Digital Skills,6,Completed,62,88,1,1235
+DBR140,Manufacturing,AI & Digital Skills,7,Completed,42,79,1,4068
+DBR141,Sales,AI & Digital Skills,20,Completed,68,61,5,3838
+DBR142,Sales,Product Knowledge,9,Completed,69,58,1,3515
+DBR143,Quality Control,Data Analytics,17,Completed,66,62,5,3389
+DBR144,Supply Chain,Communication Skills,14,Completed,58,74,4,1461
+DBR145,Marketing,Leadership Development,2,Completed,48,83,2,3489
+DBR146,Manufacturing,Leadership Development,23,Completed,66,64,2,4348
+DBR147,Quality Control,Product Knowledge,21,Completed,50,88,2,1526
+DBR148,Supply Chain,Leadership Development,18,In Progress,38,80,2,4365
+DBR149,Quality Control,AI & Digital Skills,8,Completed,71,95,2,3363
+DBR150,R&D,Communication Skills,14,Completed,55,57,2,3001
+DBR151,Supply Chain,Quality Management,5,Completed,48,60,2,2447
+DBR152,Supply Chain,Leadership Development,5,Not Started,65,59,4,1677
+DBR153,Marketing,AI & Digital Skills,7,Completed,52,59,1,511
+DBR154,Supply Chain,Quality Management,20,Completed,41,77,3,4899
+DBR155,Quality Control,Communication Skills,13,Not Started,44,63,5,3864
+DBR156,Supply Chain,Quality Management,23,In Progress,41,89,3,3522
+DBR157,Marketing,AI & Digital Skills,8,In Progress,67,74,3,3871
+DBR158,Marketing,Data Analytics,11,Completed,57,89,1,3330
+DBR159,R&D,Data Analytics,20,Completed,55,72,1,542
+DBR160,Quality Control,Quality Management,8,Completed,53,71,1,1443
+DBR161,Sales,Product Knowledge,4,In Progress,53,78,2,2890
+DBR162,Sales,Quality Management,14,Completed,70,57,4,3045
+DBR163,Supply Chain,Leadership Development,14,Completed,63,86,2,2911
+DBR164,R&D,Leadership Development,19,Completed,52,89,4,1504
+DBR165,Manufacturing,Data Analytics,21,In Progress,36,92,4,520
+DBR166,Supply Chain,Product Knowledge,9,Completed,35,67,3,906
+DBR167,R&D,AI & Digital Skills,10,Completed,39,79,3,1514
+DBR168,Quality Control,Leadership Development,8,Completed,54,63,4,4931
+DBR169,Quality Control,Data Analytics,2,Completed,45,58,4,2338
+DBR170,Quality Control,Communication Skills,4,Completed,36,68,2,3688
+DBR171,Quality Control,Data Analytics,14,Completed,37,91,2,1214
+DBR172,Quality Control,Leadership Development,18,Completed,57,88,3,4646
+DBR173,R&D,Leadership Development,2,Completed,46,65,1,4354
+DBR174,R&D,Data Analytics,7,Completed,54,95,4,4919
+DBR175,Marketing,AI & Digital Skills,22,Completed,39,57,2,640
+DBR176,Sales,Quality Management,7,Completed,71,82,3,1463
+DBR177,Quality Control,Leadership Development,13,Completed,72,83,2,872
+DBR178,Manufacturing,Data Analytics,14,Completed,64,63,4,4135
+DBR179,R&D,Data Analytics,14,Completed,43,57,4,3041
+DBR180,Manufacturing,Product Knowledge,16,Completed,68,79,5,4110
+DBR181,Manufacturing,Quality Management,22,Completed,69,88,1,2192
+DBR182,Manufacturing,Communication Skills,17,Not Started,56,66,5,605
+DBR183,Marketing,AI & Digital Skills,23,Completed,58,63,3,2181
+DBR184,R&D,Communication Skills,22,In Progress,51,69,2,4597
+DBR185,Manufacturing,Quality Management,12,Completed,44,94,3,4516
+DBR186,Quality Control,Quality Management,6,Completed,64,79,4,3136
+DBR187,Supply Chain,Quality Management,5,In Progress,57,59,5,2637
+DBR188,Manufacturing,Communication Skills,4,Completed,66,65,5,3916
+DBR189,Marketing,Quality Management,20,Completed,51,88,5,4945
+DBR190,R&D,Data Analytics,21,Completed,51,78,3,4030
+DBR191,Marketing,Communication Skills,19,Completed,48,69,4,1786
+DBR192,Manufacturing,Quality Management,16,In Progress,43,92,2,3679
+DBR193,R&D,Data Analytics,10,In Progress,74,62,2,4154
+DBR194,Supply Chain,Product Knowledge,18,Not Started,36,59,3,2859
+DBR195,Manufacturing,Quality Management,15,Completed,59,80,5,944
+DBR196,Marketing,Communication Skills,16,Completed,73,72,1,535
+DBR197,Sales,Leadership Development,2,Not Started,43,60,3,1975
+DBR198,Quality Control,Quality Management,22,Completed,56,91,3,4457
+DBR199,Marketing,Leadership Development,23,Completed,38,67,4,2298
+DBR200,R&D,Data Analytics,23,Completed,60,82,2,2345
+DBR201,Manufacturing,Product Knowledge,4,Completed,63,59,3,1908
+DBR202,Quality Control,AI & Digital Skills,17,In Progress,68,67,3,2208
+DBR203,Manufacturing,Product Knowledge,24,Completed,57,71,5,3438
+DBR204,R&D,Quality Management,12,In Progress,71,94,5,1800
+DBR205,Manufacturing,Leadership Development,13,Completed,45,86,1,1743
+DBR206,Sales,Leadership Development,11,Completed,40,83,4,4476
+DBR207,Quality Control,Communication Skills,17,Completed,52,57,1,3597
+DBR208,Quality Control,Leadership Development,9,In Progress,55,94,5,509
+DBR209,R&D,Communication Skills,7,Completed,70,88,2,2925
+DBR210,Sales,Data Analytics,13,Completed,72,94,5,2160
+DBR211,Marketing,AI & Digital Skills,22,Completed,68,81,4,3131
+DBR212,Manufacturing,Quality Management,9,In Progress,51,67,5,1572
+DBR213,Supply Chain,Communication Skills,5,Completed,71,87,4,3725
+DBR214,Manufacturing,AI & Digital Skills,9,In Progress,59,60,4,1816
+DBR215,Manufacturing,Leadership Development,19,Completed,72,78,4,4645
+DBR216,Marketing,Leadership Development,6,Completed,46,73,4,4183
+DBR217,Manufacturing,AI & Digital Skills,10,Completed,57,70,4,3773
+DBR218,Sales,Leadership Development,5,Completed,56,94,2,645
+DBR219,Sales,Data Analytics,23,Completed,55,82,1,3540
+DBR220,Quality Control,Data Analytics,18,Completed,61,87,3,1962
+DBR221,R&D,AI & Digital Skills,10,Completed,65,95,1,2084
+DBR222,Supply Chain,Communication Skills,2,In Progress,40,67,4,982
+DBR223,Manufacturing,Communication Skills,22,Completed,61,79,2,3679
+DBR224,Manufacturing,AI & Digital Skills,21,Completed,74,90,5,1749
+DBR225,Marketing,Communication Skills,14,In Progress,68,81,2,1130
+DBR226,R&D,Communication Skills,17,Completed,46,92,4,1161
+DBR227,Sales,Data Analytics,14,Completed,41,61,2,4003
+DBR228,Supply Chain,Communication Skills,15,Not Started,44,59,2,3352
+DBR229,Quality Control,Product Knowledge,4,Completed,51,85,4,2966
+DBR230,Sales,Quality Management,7,Completed,60,77,2,1487
+DBR231,R&D,Leadership Development,19,Completed,55,64,3,2046
+DBR232,Quality Control,Product Knowledge,20,In Progress,62,86,3,1149
+DBR233,Marketing,Communication Skills,6,Completed,36,84,2,1468
+DBR234,Marketing,Data Analytics,16,Completed,35,93,5,3137
+DBR235,Manufacturing,AI & Digital Skills,3,In Progress,70,85,4,1600
+DBR236,R&D,Communication Skills,11,In Progress,60,72,3,940
+DBR237,Supply Chain,Data Analytics,19,Completed,63,90,5,1269
+DBR238,Quality Control,Quality Management,14,Completed,55,56,2,1843
+DBR239,Sales,Communication Skills,6,Completed,45,68,5,4858
+DBR240,R&D,AI & Digital Skills,24,Completed,74,67,1,4229
+DBR241,R&D,Data Analytics,2,Completed,45,83,3,4406
+DBR242,Marketing,Data Analytics,23,Completed,70,66,2,2077
+DBR243,Manufacturing,Data Analytics,2,In Progress,73,93,4,4508
+DBR244,Manufacturing,Quality Management,19,In Progress,74,56,2,3851
+DBR245,Quality Control,Communication Skills,16,Completed,69,86,4,2849
+DBR246,Marketing,Quality Management,18,In Progress,68,67,2,4102
+DBR247,R&D,Leadership Development,12,Completed,58,81,5,1741
+DBR248,Supply Chain,Leadership Development,22,In Progress,56,95,5,1625
+DBR249,Marketing,Communication Skills,23,Completed,39,71,5,3101
+DBR250,Quality Control,Quality Management,18,Completed,67,94,1,1690
